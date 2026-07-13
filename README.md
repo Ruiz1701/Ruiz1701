@@ -93,6 +93,18 @@ Natural language processing project using Hugging Face Transformers for text ana
 
 - LinkedIn: https://linkedin.com/in/alexanderruiz1701
 - Email: alexrruiz.tech@gmail.com
+
+
+
+## 📈 GitHub Stats
+
+![Alexander's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ruiz1701&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ruiz1701&layout=compact&theme=default)
+
+
+
+
 <!--
 **Ruiz1701/Ruiz1701** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
