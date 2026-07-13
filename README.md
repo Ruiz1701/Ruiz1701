@@ -11,6 +11,7 @@ Computer Information Systems graduate with a passion for data analytics, machine
 - 🚀 Seeking entry-level opportunities in Data Analytics, AI, and Business Intelligence
 
 
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -50,6 +51,7 @@ Computer Information Systems graduate with a passion for data analytics, machine
 - Jupyter Notebook
 
 
+
 ## 📂 Featured Projects
 
 ### 🛫 Flight Delay Prediction
@@ -84,6 +86,13 @@ Natural language processing project using Hugging Face Transformers for text ana
 - IBM Applied AI Professional Certificate
 - IBM AI Engineering Professional Certificate
 - LSU AI & Machine Learning Certificate
+
+
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/alexanderruiz1701
+- Email: alexrruiz.tech@gmail.com
 <!--
 **Ruiz1701/Ruiz1701** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
