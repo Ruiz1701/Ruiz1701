@@ -96,11 +96,6 @@ Natural language processing project using Hugging Face Transformers for text ana
 
 
 
-## 📈 GitHub Stats
-
-![Alexander's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ruiz1701&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ruiz1701&layout=compact&theme=default)
 
 
 
