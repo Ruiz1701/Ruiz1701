@@ -78,7 +78,12 @@ Natural language processing project using Hugging Face Transformers for text ana
 
 **Technologies:** Python, Hugging Face, Machine Learning
 
+## 📜 Certifications
 
+- AWS Fundamentals
+- IBM Applied AI Professional Certificate
+- IBM AI Engineering Professional Certificate
+- LSU AI & Machine Learning Certificate
 <!--
 **Ruiz1701/Ruiz1701** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
