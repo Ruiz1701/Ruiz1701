@@ -1,98 +1,80 @@
-# Hi, I'm Alexander Ruiz 👋
+# Alexander Ruiz
 
-Computer Information Systems graduate with a passion for data analytics, machine learning, artificial intelligence, and business intelligence. I enjoy building projects that solve real-world problems using data and continuously learning new technologies.
+**Computer Information Systems Graduate | Data Analytics | Machine Learning | Artificial Intelligence**
 
-## 👨‍💻 About Me
+I build data-driven applications and machine learning solutions using Python, SQL, and modern AI technologies. My work focuses on transforming raw data into meaningful insights, developing predictive models, and exploring practical applications of artificial intelligence.
 
-- 🎓 B.S. in Computer Information Systems
-- 🤖 Passionate about Data Analytics, Artificial Intelligence, and Machine Learning
-- 📊 Building projects with Python, SQL, PostgreSQL, Tableau, and Machine Learning
-- 🌱 Currently learning advanced SQL, PostgreSQL, Tableau, and Large Language Models (LLMs)
-- 🚀 Seeking entry-level opportunities in Data Analytics, AI, and Business Intelligence
+## About Me
 
+- B.S. in Computer Information Systems from Louisiana Tech University
+- Experience with data analysis, predictive modeling, machine learning, and data visualization
+- Hands-on experience developing classification models, recommendation systems, and data-driven applications
+- Interested in AI engineering, data science, analytics, and software development
+- Continuously expanding my knowledge of large language models, cloud technologies, and data engineering
 
+## Technical Skills
 
-## 🛠️ Tech Stack
+**Programming:** Python, SQL
 
-### Languages
-- Python
-- SQL
+**Data Analytics:** Pandas, NumPy, Data Cleaning, Exploratory Data Analysis, Statistical Analysis
 
-### Databases
-- PostgreSQL
+**Machine Learning:** Scikit-learn, XGBoost, Random Forest, Gradient Boosting, Regression, Classification, Clustering
 
-### Data Analysis
-- Pandas
-- NumPy
-- Data Cleaning
-- Basic Statistics
+**Artificial Intelligence:** Generative AI, Large Language Models, Prompt Engineering, Hugging Face
 
-### Machine Learning
-- Scikit-learn
-- Regression Modeling
-- Classification Modeling
-- Clustering
-- Time-Series Analysis
+**Databases:** PostgreSQL
 
-### Artificial Intelligence
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- Hugging Face
+**Visualization:** Tableau, Matplotlib, Seaborn
 
-### Data Visualization
-- Tableau
-- Matplotlib
+**Development Tools:** Git, GitHub, VS Code, Jupyter Notebook
 
-### Tools
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
+## Featured Projects
 
+### Flight Delay Prediction | Machine Learning
 
+Developed a machine learning application to predict flight delays using historical flight data.
 
-## 📂 Featured Projects
+- Performed data cleaning, preprocessing, and exploratory analysis
+- Trained and evaluated multiple classification algorithms, including Random Forest, Gradient Boosting, SGD, and XGBoost
+- Addressed class imbalance and evaluated performance using precision, recall, and F1-score
+- Explored classification threshold adjustments to improve prediction performance
+- Developed an interactive prediction interface using Gradio
 
-### 🛫 Flight Delay Prediction
-Machine learning project that predicts flight delays using Python, data preprocessing, and classification models.
+**Technologies:** Python, Pandas, Scikit-learn, XGBoost, Matplotlib, Gradio
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib
+### Spotify Music Recommendation System | Unsupervised Learning
 
----
+Developed a music recommendation project using audio features and clustering techniques.
 
-### 🎵 Spotify Music Recommendation System
-Recommendation system that groups similar songs using machine learning and audio feature analysis.
+- Analyzed song characteristics to identify similarities between tracks
+- Applied clustering algorithms to group songs based on audio features
+- Explored feature preprocessing and similarity-based recommendations
 
-**Technologies:** Python, Scikit-learn, Pandas
+**Technologies:** Python, Pandas, Scikit-learn
 
----
+### Amazon Retail Sales Analytics | SQL & Business Intelligence
 
-### 🛒 Amazon Retail Sales Analytics *(In Progress)*
-Built a retail sales database and analyzed sales trends using SQL and interactive Tableau dashboards.
+*In Progress*
+
+Developing a retail analytics project focused on querying transactional data and identifying business performance trends.
+
+- Building and querying a relational database using PostgreSQL
+- Analyzing sales trends, product performance, and revenue patterns
+- Developing visualizations to communicate business insights
 
 **Technologies:** PostgreSQL, SQL, Tableau
 
----
+## Certifications
 
-### 🤖 NLP / AI Project
-Natural language processing project using Hugging Face Transformers for text analysis and classification.
-
-**Technologies:** Python, Hugging Face, Machine Learning
-
-## 📜 Certifications
-
-- AWS Fundamentals
 - IBM Applied AI Professional Certificate
 - IBM AI Engineering Professional Certificate
 - LSU AI & Machine Learning Certificate
 
+## Connect
 
+**LinkedIn:** [linkedin.com/in/alexanderruiz1701](https://linkedin.com/in/alexanderruiz1701)
 
-## 📫 Connect With Me
-
-- LinkedIn: https://linkedin.com/in/alexanderruiz1701
-- Email: alexrruiz.tech@gmail.com
+**Email:** [alexrruiz.tech@gmail.com](mailto:alexrruiz.tech@gmail.com)
 
 
 
